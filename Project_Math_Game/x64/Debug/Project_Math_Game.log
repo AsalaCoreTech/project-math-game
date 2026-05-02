@@ -1,0 +1,11 @@
+﻿  Project_Math_Game.cpp
+D:\تطبيق كورسات\projects\Project_Math_Game\Project_Math_Game\Project_Math_Game.cpp(77,15): warning C4244: 'return': conversion from 'int' to 'float', possible loss of data
+D:\تطبيق كورسات\projects\Project_Math_Game\Project_Math_Game\Project_Math_Game.cpp(79,15): warning C4244: 'return': conversion from 'int' to 'float', possible loss of data
+D:\تطبيق كورسات\projects\Project_Math_Game\Project_Math_Game\Project_Math_Game.cpp(81,15): warning C4244: 'return': conversion from 'int' to 'float', possible loss of data
+D:\تطبيق كورسات\projects\Project_Math_Game\Project_Math_Game\Project_Math_Game.cpp(83,15): warning C4244: 'return': conversion from 'int' to 'float', possible loss of data
+D:\تطبيق كورسات\projects\Project_Math_Game\Project_Math_Game\Project_Math_Game.cpp(102,46): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+D:\تطبيق كورسات\projects\Project_Math_Game\Project_Math_Game\Project_Math_Game.cpp(108,46): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+D:\تطبيق كورسات\projects\Project_Math_Game\Project_Math_Game\Project_Math_Game.cpp(114,54): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+D:\تطبيق كورسات\projects\Project_Math_Game\Project_Math_Game\Project_Math_Game.cpp(87,1): warning C4715: 'simple_calculator': not all control paths return a value
+D:\تطبيق كورسات\projects\Project_Math_Game\Project_Math_Game\Project_Math_Game.cpp(118,1): warning C4715: 'generate_question': not all control paths return a value
+  Project_Math_Game.vcxproj -> D:\تطبيق كورسات\projects\Project_Math_Game\x64\Debug\Project_Math_Game.exe
